@@ -1,4 +1,10 @@
-// Generate a random value as either rock, paper, or scissors 
+// Generate a random value as either rock, paper, or scissors
+function getComputerChoice() {
+    return Math.floor(Math.random() * 3 );
+}
+
+console.log(getComputerChoice());
+
 // Set up scores for computer and user begin with zero
 // Set up maximum number of rounds being five
 // Set up round number count
